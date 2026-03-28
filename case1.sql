@@ -83,8 +83,9 @@ CREATE TABLE exam(
     FOREIGN KEY (section_id) REFERENCES section (section_id),
     FOREIGN KEY (r_number) REFERENCES room (r_number)
 );
- CREATE DATABASE company_db;
- use company_db;
+ CREATE DATABASE IF NOT EXISTS company_db;
+ USE company_db;
+ 
 CREATE TABLE employee(
     ssno INT PRIMARY KEY,
     name VARCHAR(100) NOT NULL,
